@@ -3,7 +3,9 @@ GEM
   specs:
     diff-lcs (1.3)
     influxdb (0.8.0)
-    mqtt (0.6.0)
+    logger (1.7.0)
+    mqtt (0.7.0)
+      logger
     rspec (3.9.0)
       rspec-core (~> 3.9.0)
       rspec-expectations (~> 3.9.0)
